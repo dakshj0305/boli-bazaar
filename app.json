@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Boli Bazaar",
+    "slug": "boli-bazaar",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.bolibazaar"
+    },
+    "android": {
+      "package": "com.example.bolibazaar",
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F0E7"
+      },
+      "usesCleartextTraffic": true
+    },
+    "extra": {
+      "eas": {
+        "projectId": "59b16914-abb4-43e1-ad8b-92cc014ae03a"
+      }
+    }
+  }
+}
