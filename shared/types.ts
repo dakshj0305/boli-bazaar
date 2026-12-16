@@ -1,0 +1,4 @@
+export type PublicCard = { id: string; name: string; category: string; emoji: string; note: string; referencePrice: number; openingBid: number };
+export type Player = { id: string; name: string; connected: boolean; budget: number; cards: (PublicCard & { paid?: number })[]; passed: boolean; isHost: boolean };
+export type Auction = { card: PublicCard; bid: number; leaderId: string | null; turnId: string; eligibleIds: string[]; passedIds: string[]; lot: number };
+export type RoomState = { code: string; phase: 'lobby'|'auction'|'finished'; hostId: string; players: Player[]; auction?: Auction; lot: number; totalLots: number; lastEvent?: string; results?: { playerId: string; name: string; score: number; spent: number; leftover: number; cards: { name: string; paid: number; score: number }[] }[] };
